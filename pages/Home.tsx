@@ -425,7 +425,8 @@ export const Home: React.FC = () => {
              </div>
           </div>
 
-          {/* Wochenblatt */}
+          {/* Wochenblatt – erscheint automatisch ab Erscheinungstag Ausgabe 481 (17.12.2026, Kanaren-Zeit) */}
+          {new Date() >= new Date('2026-12-17T00:00:00Z') && (
           <a
             href={SITE_CONFIG.wochenblattArtikelUrl}
             target="_blank"
@@ -444,6 +445,7 @@ export const Home: React.FC = () => {
               {t.home.pressCta} <ArrowRight size={18} className="ml-2 group-hover:translate-x-1 transition-transform" />
             </div>
           </a>
+          )}
 
           <div className="flex flex-col sm:flex-row justify-center items-center gap-6">
             <Button size="lg" className="bg-[#1877F2] hover:bg-[#166fe5] px-10 border-none" onClick={() => window.open(SITE_CONFIG.facebookUrl, '_blank')}>
