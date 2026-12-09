@@ -123,6 +123,7 @@ export default async function handler(req: any, res: any) {
       honeypot,
       lang,
       consent,
+      campaign,
     } = body;
 
     // Anti-Spam
@@ -168,7 +169,7 @@ export default async function handler(req: any, res: any) {
       magnet_slug: magnetSlug,
       consent_privacy: consent === undefined ? true : !!consent,
       lang: finalLang,
-      source: `website_download_${finalLang}`,
+      source: `website_download_${finalLang}` + (String(campaign || '').replace(/[^a-z0-9_-]/gi, '').slice(0, 30) ? `__${String(campaign).replace(/[^a-z0-9_-]/gi, '').slice(0, 30).toLowerCase()}` : ''),
       user_agent: req.headers["user-agent"] || "unknown",
     };
 

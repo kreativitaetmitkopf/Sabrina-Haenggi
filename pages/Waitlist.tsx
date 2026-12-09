@@ -3,6 +3,7 @@ import { ArrowLeft, Clock, Shield, CheckCircle2, Loader2, Send } from 'lucide-re
 import { useNavigate, useLocation } from 'react-router-dom';
 import { SEO } from '../components/SEO';
 import { Language, TRANSLATIONS } from '../lib/translations';
+import { withSource } from '../lib/tracking';
 
 export const Waitlist: React.FC = () => {
   const navigate = useNavigate();
@@ -43,7 +44,7 @@ export const Waitlist: React.FC = () => {
         body: JSON.stringify({
           ...formData,
           lang: currentLang,
-          source: `website_waitlist_page_${currentLang}`
+          source: withSource(`website_waitlist_page_${currentLang}`)
         }),
       });
 

@@ -1,5 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { Button } from '../components/Button';
+import { Newspaper } from 'lucide-react';
 import { CheckCircle2, Heart, Clock, Phone, MapPin, AlertCircle, ChevronDown, Facebook, MessageCircle, ArrowRight } from 'lucide-react';
 import { useNavigate, useLocation } from 'react-router-dom';
 import { SITE_CONFIG } from '../constants';
@@ -423,6 +424,26 @@ export const Home: React.FC = () => {
                 </div>
              </div>
           </div>
+
+          {/* Wochenblatt */}
+          <a
+            href={SITE_CONFIG.wochenblattUrl}
+            target="_blank"
+            rel="noopener"
+            className="group mb-16 flex flex-col sm:flex-row items-center gap-6 rounded-3xl border border-accent/40 bg-accent/10 p-8 hover:shadow-xl transition-shadow"
+          >
+            <div className="w-16 h-16 shrink-0 rounded-2xl bg-white flex items-center justify-center shadow">
+              <Newspaper className="text-dark" size={30} />
+            </div>
+            <div className="flex-grow text-center sm:text-left">
+              <div className="text-xs font-bold uppercase tracking-widest text-gray-500 mb-1">{t.home.pressKicker}</div>
+              <h4 className="text-xl font-bold text-dark mb-1">{t.home.pressTitle}</h4>
+              <p className="text-gray-600">{t.home.pressText}</p>
+            </div>
+            <div className="text-primary font-bold flex items-center whitespace-nowrap">
+              {t.home.pressCta} <ArrowRight size={18} className="ml-2 group-hover:translate-x-1 transition-transform" />
+            </div>
+          </a>
 
           <div className="flex flex-col sm:flex-row justify-center items-center gap-6">
             <Button size="lg" className="bg-[#1877F2] hover:bg-[#166fe5] px-10 border-none" onClick={() => window.open(SITE_CONFIG.facebookUrl, '_blank')}>

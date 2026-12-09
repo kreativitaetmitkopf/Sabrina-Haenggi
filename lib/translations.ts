@@ -128,6 +128,10 @@ export const TRANSLATIONS = {
       fbCardPostText: "Auf Facebook gepostet",
       fbCardReadText: "Beitrag lesen",
       fbCardCurrentText: "Aktueller Beitrag",
+      pressKicker: "Presse",
+      pressTitle: "Sabrina im Wochenblatt",
+      pressText: "Unsere Anzeige erscheint im Wochenblatt, der deutschsprachigen Zeitung der Kanaren.",
+      pressCta: "Zum Wochenblatt",
       fbPosts: [
         "Einblicke in den Alltag auf Lanzarote: Heute beschäftigen wir uns mit der individuellen Betreuung in unserer Pflege-WG...",
         "Warum die Entscheidung für eine Begleitung im Ausland oft die richtige ist – Transparenz und Vertrauen sind die Basis...",
@@ -446,6 +450,10 @@ export const TRANSLATIONS = {
       fbCardPostText: "Publicado en Facebook",
       fbCardReadText: "Leer publicación",
       fbCardCurrentText: "Última publicación",
+      pressKicker: "Prensa",
+      pressTitle: "Sabrina en el Wochenblatt",
+      pressText: "Nuestro anuncio aparece en el Wochenblatt, el periódico en alemán de Canarias.",
+      pressCta: "Ir al Wochenblatt",
       fbPosts: [
         "Un día cualquiera en Lanzarote: Hoy nos centramos en la atención personalizada en nuestra vivienda tutelada...",
         "Por qué contar con apoyo profesional en el extranjero suele ser la mejor decisión. La confianza y la transparencia son la clave...",
@@ -764,6 +772,10 @@ export const TRANSLATIONS = {
       fbCardPostText: "Posted on Facebook",
       fbCardReadText: "Read post",
       fbCardCurrentText: "Current Post",
+      pressKicker: "Press",
+      pressTitle: "Sabrina in the Wochenblatt",
+      pressText: "Our ad appears in the Wochenblatt, the German-language newspaper of the Canary Islands.",
+      pressCta: "Visit Wochenblatt",
       fbPosts: [
         "Insights into daily life in Lanzarote: Today we focus on individual care in our shared senior flat...",
         "Why choosing care abroad is often the right choice – trust and transparency are the key foundation...",

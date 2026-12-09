@@ -5,6 +5,7 @@ import { Checkbox } from './Checkbox';
 import { LeadMagnet, LeadFormData } from '../types';
 import { Lock, Mail } from 'lucide-react';
 import { Language, TRANSLATIONS } from '../lib/translations';
+import { getSource } from '../lib/tracking';
 
 interface LeadFormProps {
   magnet: {
@@ -94,7 +95,8 @@ export const LeadForm: React.FC<LeadFormProps> = ({ magnet, onSuccess }) => {
         body: JSON.stringify({
           ...formData,
           magnetSlug: magnet.slug,
-          lang: currentLang
+          lang: currentLang,
+          campaign: getSource()
         }),
       });
 

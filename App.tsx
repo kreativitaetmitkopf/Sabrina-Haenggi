@@ -11,10 +11,16 @@ import { Waitlist } from './pages/Waitlist';
 import { WaitlistSuccess } from './pages/WaitlistSuccess';
 import { Legal } from './pages/Legal';
 import { LanguageRedirect } from './components/LanguageRedirect';
+import { Analytics } from '@vercel/analytics/react';
+import { captureSource } from './lib/tracking';
 
 // Persists the language in localStorage whenever a user visits a language route manually
 const LanguagePersister: React.FC = () => {
-  const { pathname } = useLocation();
+  const { pathname, search } = useLocation();
+
+  useEffect(() => {
+    captureSource(search);
+  }, [search]);
   
   useEffect(() => {
     const firstSegment = pathname.split('/')[1];
@@ -51,6 +57,7 @@ const App: React.FC = () => {
         </main>
         <Footer />
       </div>
+      <Analytics />
     </Router>
   );
 };
