@@ -362,7 +362,7 @@ export const Home: React.FC = () => {
                       {t.home.fbPosts[0]}
                    </p>
                    <div className="w-full h-48 bg-gray-50 rounded-2xl flex items-center justify-center overflow-hidden">
-                      <img src={newsKursImage} alt="Sabrina Hänggi im Erste-Hilfe-Kurs NOTFALLFIT" className="w-full h-full object-cover" loading="lazy" />
+                      <img src={newsKursImage} alt="Sabrina Hänggi im Erste-Hilfe-Kurs NOTFALLFIT" className="w-full h-full object-cover object-[center_32%]" loading="lazy" />
                    </div>
                 </div>
                 <div className="p-6 pt-0 mt-auto">
