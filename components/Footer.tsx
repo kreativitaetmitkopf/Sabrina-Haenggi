@@ -1,7 +1,7 @@
 import React from 'react';
 import { NavLink, useLocation } from 'react-router-dom';
 import { SITE_CONFIG } from '../constants';
-import { Facebook, Mail, MapPin } from 'lucide-react';
+import { Facebook, Mail, MapPin, Newspaper } from 'lucide-react';
 import { Language, TRANSLATIONS } from '../lib/translations';
 
 export const Footer: React.FC = () => {
@@ -28,6 +28,15 @@ export const Footer: React.FC = () => {
                 <Mail size={24} />
               </a>
             </div>
+            <a
+              href={SITE_CONFIG.wochenblattUrl}
+              target="_blank"
+              rel="noopener"
+              className="mt-6 inline-flex items-center gap-2 rounded-full border border-gray-700 px-4 py-2 text-sm text-gray-300 hover:border-accent hover:text-accent transition-colors"
+            >
+              <Newspaper size={18} />
+              {t.footer.pressLabel}
+            </a>
           </div>
 
           {/* Column 2: Quick Links */}

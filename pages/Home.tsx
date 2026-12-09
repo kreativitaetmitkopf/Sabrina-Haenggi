@@ -5,8 +5,8 @@ import { useNavigate, useLocation } from 'react-router-dom';
 import { SITE_CONFIG } from '../constants';
 import { SEO } from '../components/SEO';
 import profileImage from '../assets/Über Sabrina Website.jpg.jpeg';
-import heroImage from '../assets/HeaderBild Sabrina .png';
-import angehoerigenImage from '../assets/Angehörigen Bild.png';
+import heroImage from '../assets/hero-sabrina.webp';
+import angehoerigenImage from '../assets/angehoerige.webp';
 import { Language, TRANSLATIONS } from '../lib/translations';
 
 export const Home: React.FC = () => {
@@ -153,8 +153,12 @@ export const Home: React.FC = () => {
                   <img 
                     src={heroImage} 
                     alt="Sabrina Hänggi" 
-                    className="rounded-[2.5rem] w-full h-[400px] lg:h-[600px] object-cover shadow-inner" 
+                    className="rounded-[2.5rem] w-full h-[400px] lg:h-[600px] object-cover shadow-inner bg-primary/10" 
+                    width={1200}
+                    height={1600}
                     loading="eager"
+                    decoding="async"
+                    fetchPriority="high"
                   />
                   {/* Floating Badge */}
                   <div className="absolute -bottom-6 -left-6 bg-white p-6 rounded-3xl shadow-2xl border border-gray-50 max-w-[200px] animate-pulse">

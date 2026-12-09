@@ -59,6 +59,7 @@ export const TRANSLATIONS = {
       copyright: "© {year} Sabrina Hänggi. Alle Rechte vorbehalten.",
       notLegalAdvice: "Dies ist keine Rechtsberatung. Für medizinische Notfälle wählen Sie immer die 112.",
       createdWithLove: "Erstellt mit 🩷 von Marion Hänggi... beim Kaffee ☕",
+      pressLabel: "Bekannt aus dem Wochenblatt",
     },
     home: {
       badge: "Ihr Pflegedienst auf Lanzarote",
@@ -376,6 +377,7 @@ export const TRANSLATIONS = {
       copyright: "© {year} Sabrina Hänggi. Todos los derechos reservados.",
       notLegalAdvice: "Esto no constituye asesoramiento legal. En caso de emergencias médicas, marque siempre el 112.",
       createdWithLove: "Creado con 🩷 por Marion Hänggi... tomando un café ☕",
+      pressLabel: "Visto en el Wochenblatt",
     },
     home: {
       badge: "Su servicio de asistencia en Lanzarote",
@@ -693,6 +695,7 @@ export const TRANSLATIONS = {
       copyright: "© {year} Sabrina Hänggi. All rights reserved.",
       notLegalAdvice: "This is not legal advice. In case of medical emergencies, always dial 112.",
       createdWithLove: "Created with 🩷 by Marion Hänggi... over coffee ☕",
+      pressLabel: "As seen in Wochenblatt",
     },
     home: {
       badge: "Your Care Service in Lanzarote",

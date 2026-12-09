@@ -8,6 +8,7 @@ export const SITE_CONFIG = {
   whatsappUrl: 'https://wa.me/34682187615',
   email: 'haenggi.sabrina@gmail.com',
   facebookUrl: 'https://www.facebook.com/sabrina.haenggi?locale=de_DE',
+  wochenblattUrl: 'https://www.wochenblatt.es/',
   whitepaperId: '1Xs3JbwtMFbjLZXlyFChOMUspMT_Ht-ZnWIVdxTMSrsE',
 };
 
