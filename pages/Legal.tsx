@@ -56,6 +56,11 @@ export const Legal: React.FC = () => {
             <p className="text-gray-600 leading-relaxed mb-6">
               {t.legal.p3Desc3}
             </p>
+
+            <h4 className="text-lg font-bold text-primary mt-4 mb-2">{t.legal.p3Sub3}</h4>
+            <p className="text-gray-600 leading-relaxed mb-6">
+              {t.legal.p3Desc4}
+            </p>
           </>
         ) : (
           <>
