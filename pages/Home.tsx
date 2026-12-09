@@ -427,7 +427,7 @@ export const Home: React.FC = () => {
 
           {/* Wochenblatt */}
           <a
-            href={SITE_CONFIG.wochenblattUrl}
+            href={SITE_CONFIG.wochenblattArtikelUrl}
             target="_blank"
             rel="noopener"
             className="group mb-16 flex flex-col sm:flex-row items-center gap-6 rounded-3xl border border-accent/40 bg-accent/10 p-8 hover:shadow-xl transition-shadow"

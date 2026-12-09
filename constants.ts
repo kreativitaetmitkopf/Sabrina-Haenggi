@@ -9,6 +9,7 @@ export const SITE_CONFIG = {
   email: 'haenggi.sabrina@gmail.com',
   facebookUrl: 'https://www.facebook.com/sabrina.haenggi?locale=de_DE',
   wochenblattUrl: 'https://www.wochenblatt.es/',
+  wochenblattArtikelUrl: 'https://www.wochenblatt.es/ausgabe/481/99J7/Wochenblatt%20481%20Seite%2011.pdf',
   whitepaperId: '1Xs3JbwtMFbjLZXlyFChOMUspMT_Ht-ZnWIVdxTMSrsE',
 };
 
