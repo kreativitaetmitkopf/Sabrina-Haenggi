@@ -8,6 +8,9 @@ import { SEO } from '../components/SEO';
 import profileImage from '../assets/Über Sabrina Website.jpg.jpeg';
 import heroImage from '../assets/hero-sabrina.webp';
 import angehoerigenImage from '../assets/angehoerige.webp';
+import newsKursImage from '../assets/news-kurs.webp';
+import newsGuetzliImage from '../assets/news-guetzli.webp';
+import newsBaselImage from '../assets/news-basel.webp';
 import { Language, TRANSLATIONS } from '../lib/translations';
 
 export const Home: React.FC = () => {
@@ -343,7 +346,7 @@ export const Home: React.FC = () => {
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16 items-start">
              {/* Facebook Card 1 */}
-             <div className="bg-white rounded-3xl shadow-lg border border-gray-100 overflow-hidden flex flex-col h-full hover:shadow-xl transition-shadow cursor-pointer" onClick={() => window.open('https://www.facebook.com/sabrina.haenggi/posts/pfbid0LdaHwAubVp77a3BRZSFVao9Tuc38MwM4JpEN7VRGmgHRE88FHCRx6axpQsqdL2xXl', '_blank')}>
+             <div className="bg-white rounded-3xl shadow-lg border border-gray-100 overflow-hidden flex flex-col h-full hover:shadow-xl transition-shadow cursor-pointer" onClick={() => window.open('https://www.facebook.com/sabrina.haenggi/posts/10246779336606664', '_blank')}>
                 <div className="p-6 flex items-center gap-4 border-b border-gray-50">
                    <div className="w-12 h-12 rounded-full overflow-hidden bg-gray-100">
                       <img src={profileImage} alt="Sabrina Hänggi" className="w-full h-full object-cover" />
@@ -359,7 +362,7 @@ export const Home: React.FC = () => {
                       {t.home.fbPosts[0]}
                    </p>
                    <div className="w-full h-48 bg-gray-50 rounded-2xl flex items-center justify-center overflow-hidden">
-                      <img src={heroImage} alt="Post" className="w-full h-full object-cover opacity-80" />
+                      <img src={newsKursImage} alt="Sabrina Hänggi im Erste-Hilfe-Kurs NOTFALLFIT" className="w-full h-full object-cover" loading="lazy" />
                    </div>
                 </div>
                 <div className="p-6 pt-0 mt-auto">
@@ -370,7 +373,7 @@ export const Home: React.FC = () => {
              </div>
 
              {/* Facebook Card 2 */}
-             <div className="bg-white rounded-3xl shadow-lg border border-gray-100 overflow-hidden flex flex-col h-full hover:shadow-xl transition-shadow cursor-pointer" onClick={() => window.open('https://www.facebook.com/sabrina.haenggi/posts/pfbid0RAt1soaDo8cq2huuKKhmGpPz3HcTopMhR3zfcG1hEPBUjiTZKpLvK2NBbj81NDrzl', '_blank')}>
+             <div className="bg-white rounded-3xl shadow-lg border border-gray-100 overflow-hidden flex flex-col h-full hover:shadow-xl transition-shadow cursor-pointer" onClick={() => window.open('https://www.facebook.com/sabrina.haenggi/posts/10246686218518770', '_blank')}>
                 <div className="p-6 flex items-center gap-4 border-b border-gray-50">
                    <div className="w-12 h-12 rounded-full overflow-hidden bg-gray-100">
                       <img src={profileImage} alt="Sabrina Hänggi" className="w-full h-full object-cover" />
@@ -386,7 +389,7 @@ export const Home: React.FC = () => {
                       {t.home.fbPosts[1]}
                    </p>
                    <div className="w-full h-48 bg-gray-50 rounded-2xl flex items-center justify-center overflow-hidden">
-                      <img src={angehoerigenImage} alt="Post" className="w-full h-full object-cover opacity-80" />
+                      <img src={newsGuetzliImage} alt="Weihnachtsguetzli backen mit Grossvater" className="w-full h-full object-cover" loading="lazy" />
                    </div>
                 </div>
                 <div className="p-6 pt-0 mt-auto">
@@ -397,7 +400,7 @@ export const Home: React.FC = () => {
              </div>
 
              {/* Facebook Card 3 */}
-             <div className="bg-white rounded-3xl shadow-lg border border-gray-100 overflow-hidden flex flex-col h-full hover:shadow-xl transition-shadow cursor-pointer" onClick={() => window.open('https://www.facebook.com/sabrina.haenggi/posts/pfbid0aBzmWakggoeAjffhkxgkuQDxBeZQodTafGyUo3jHb23ZSKmGt5An8DsnNBRYEtUTl', '_blank')}>
+             <div className="bg-white rounded-3xl shadow-lg border border-gray-100 overflow-hidden flex flex-col h-full hover:shadow-xl transition-shadow cursor-pointer" onClick={() => window.open('https://www.facebook.com/sabrina.haenggi/posts/10246597779187842', '_blank')}>
                 <div className="p-6 flex items-center gap-4 border-b border-gray-50">
                    <div className="w-12 h-12 rounded-full overflow-hidden bg-gray-100">
                       <img src={profileImage} alt="Sabrina Hänggi" className="w-full h-full object-cover" />
@@ -412,9 +415,8 @@ export const Home: React.FC = () => {
                    <p className="text-gray-600 line-clamp-4 mb-4">
                       {t.home.fbPosts[2]}
                    </p>
-                   <div className="w-full h-101 bg-gray-50 rounded-2xl flex items-center justify-center flex-col gap-2 p-4 min-h-[192px]">
-                      <Facebook size={32} className="text-[#1877F2] opacity-20" />
-                      <span className="text-xs text-gray-400 font-bold uppercase tracking-widest">{t.home.fbCardCurrentText}</span>
+                   <div className="w-full h-48 bg-gray-50 rounded-2xl flex items-center justify-center overflow-hidden">
+                      <img src={newsBaselImage} alt="Sabrina Hänggi mit ihren Grosseltern auf dem Basler Weihnachtsmarkt" className="w-full h-full object-cover object-[center_65%]" loading="lazy" />
                    </div>
                 </div>
                 <div className="p-6 pt-0 mt-auto">

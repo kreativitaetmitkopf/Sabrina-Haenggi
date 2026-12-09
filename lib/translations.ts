@@ -133,9 +133,9 @@ export const TRANSLATIONS = {
       pressText: "Brigitte erzählt im Wochenblatt, warum sie sich vorsorglich bei Sabrina gemeldet hat – bevor etwas passiert.",
       pressCta: "Artikel lesen",
       fbPosts: [
-        "Einblicke in den Alltag auf Lanzarote: Heute beschäftigen wir uns mit der individuellen Betreuung in unserer Pflege-WG...",
-        "Warum die Entscheidung für eine Begleitung im Ausland oft die richtige ist – Transparenz und Vertrauen sind die Basis...",
-        "Wussten Sie schon? Wir bieten auch temporäre Entlastung für pflegende Angehörige an. Machen Sie Urlaub, während wir uns kümmern..."
+        "„Alleine zu sein, wenn etwas passiert.“ Diese Sorge höre ich oft auf Lanzarote. Darum ist es so wichtig, dass möglichst viele von uns wissen, was im Notfall zu tun ist.",
+        "Mehl an den Händen und Geschichten von früher: Guetzli backen mit Grossvater. Menschen sollen das, was ihnen Freude macht, so lange wie möglich selbst tun können.",
+        "„Vielleicht ist dein Herz die Welt.“ Mein Wunsch für die Adventszeit: Ruf jemanden an, der vielleicht allein ist. Manchmal braucht es gar nicht viel."
       ],
       
       contactTitle: "Wir sind für Sie da.",
@@ -457,9 +457,9 @@ export const TRANSLATIONS = {
       pressText: "Brigitte cuenta en el Wochenblatt (en alemán) por qué contactó con Sabrina por precaución, antes de que pasara algo.",
       pressCta: "Leer el artículo",
       fbPosts: [
-        "Un día cualquiera en Lanzarote: Hoy nos centramos en la atención personalizada en nuestra vivienda tutelada...",
-        "Por qué contar con apoyo profesional en el extranjero suele ser la mejor decisión. La confianza y la transparencia son la clave...",
-        "¿Lo sabía? Ofrecemos servicios de respiro temporal para familiares cuidadores. Disfrute de sus vacaciones mientras nosotros nos ocupamos..."
+        "«Estar solo cuando pasa algo.» Es una preocupación que escucho a menudo en Lanzarote. Por eso es tan importante que muchos sepamos qué hacer en una emergencia.",
+        "Harina en las manos e historias de antes: horneando galletas con el abuelo. Las personas deben poder seguir haciendo lo que les alegra el mayor tiempo posible.",
+        "«Quizás tu corazón es el mundo.» Mi deseo para el Adviento: llama a alguien que quizás esté solo. A veces no hace falta mucho."
       ],
       
       contactTitle: "Estamos a su disposición.",
@@ -781,9 +781,9 @@ export const TRANSLATIONS = {
       pressText: "In the Wochenblatt (in German), Brigitte explains why she contacted Sabrina as a precaution – before anything happened.",
       pressCta: "Read the article",
       fbPosts: [
-        "Insights into daily life in Lanzarote: Today we focus on individual care in our shared senior flat...",
-        "Why choosing care abroad is often the right choice – trust and transparency are the key foundation...",
-        "Did you know? We also offer temporary respite care for relatives. Go on holiday while we take care of everything..."
+        "“Being alone when something happens.” I hear this worry often on Lanzarote. That is why it matters that as many of us as possible know what to do in an emergency.",
+        "Flour on our hands and stories from the past: baking Christmas cookies with Grandpa. People should be able to keep doing what brings them joy for as long as possible.",
+        "“Perhaps your heart is the world.” My wish for Advent: call someone who might be alone. Sometimes it takes very little."
       ],
       
       contactTitle: "We are here for you.",
