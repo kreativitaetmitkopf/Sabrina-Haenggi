@@ -14,7 +14,7 @@ export const TRANSLATIONS = {
     meta: {
       home: {
         title: "Mobile Pflege & 24/7 Betreuung Lanzarote",
-        description: "Ihr deutscher Pflegedienst auf Lanzarote. Mobile Pflege, medizinische Versorgung und 24h Pflege-WG. Jetzt beraten lassen.",
+        description: "Ihr deutscher Pflegedienst auf Lanzarote. Mobile Pflege und medizinische Versorgung, 24h Pflege-WG in Planung. Jetzt beraten lassen.",
       },
       downloads: {
         title: "Wissenswertes & Checklisten für Pflege auf Lanzarote",
@@ -64,7 +64,7 @@ export const TRANSLATIONS = {
     home: {
       badge: "Ihr Pflegedienst auf Lanzarote",
       heroTitle: "Pflege unter Palmen. {br} {spanStart}Sicherheit{spanEnd} für Ihre Liebsten.",
-      heroDesc: "Ob mobile Pflege vor Ort oder 24/7 Betreuung in unserer Pflege-WG: Wir schaffen Lebensqualität. Deutschsprachig, professionell und herzlich.",
+      heroDesc: "Mobile Pflege bei Ihnen vor Ort – und bald auch 24/7 Betreuung in unserer Pflege-WG, die gerade entsteht. Deutschsprachig, professionell und herzlich.",
       ctaChecklist: "Kostenlose Checkliste",
       ctaConsultation: "Erstgespräch vereinbaren",
       experienceBadge: "Über 20 Jahre Erfahrung in der Pflege",
@@ -388,7 +388,7 @@ export const TRANSLATIONS = {
     home: {
       badge: "Su servicio de asistencia en Lanzarote",
       heroTitle: "Cuidado bajo las palmeras. {br} {spanStart}Seguridad{spanEnd} para sus seres queridos.",
-      heroDesc: "Ya sea asistencia móvil a domicilio o atención 24/7 en nuestra vivienda compartida: creamos calidad de vida. Servicio profesional, cercano y en su idioma.",
+      heroDesc: "Asistencia móvil en su domicilio – y pronto también atención 24/7 en nuestra vivienda compartida, que está en preparación. Servicio profesional, cercano y en su idioma.",
       ctaChecklist: "Lista de control gratuita",
       ctaConsultation: "Reservar primera consulta",
       experienceBadge: "Más de 20 años de experiencia en enfermería",
@@ -712,7 +712,7 @@ export const TRANSLATIONS = {
     home: {
       badge: "Your Care Service in Lanzarote",
       heroTitle: "Care under palm trees. {br} {spanStart}Security{spanEnd} for your loved ones.",
-      heroDesc: "Whether mobile care at home or 24/7 support in our shared care flat: we create quality of life. German-speaking, professional, and heartfelt.",
+      heroDesc: "Mobile care in your home – and soon 24/7 support in our shared care flat, which is currently being prepared. German-speaking, professional, and heartfelt.",
       ctaChecklist: "Free Checklist",
       ctaConsultation: "Arrange Initial Consultation",
       experienceBadge: "Over 20 years of experience in nursing care",

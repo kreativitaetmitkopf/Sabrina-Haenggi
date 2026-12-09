@@ -14,7 +14,7 @@ export const SEO: React.FC<SEOProps> = ({
   schema, 
   type = 'website' 
 }) => {
-  const siteUrl = 'https://sabrinahaenggi.com'; // In Production from ENV if needed
+  const siteUrl = 'https://www.sabrinahaenggi.com'; // In Production from ENV if needed
   
   // Extract active language and subpath directly from browser location
   const pathname = window.location.pathname;
@@ -56,6 +56,7 @@ export const SEO: React.FC<SEOProps> = ({
     setMetaTag('property', 'og:type', type);
     setMetaTag('property', 'og:url', canonicalUrl);
     setMetaTag('property', 'og:title', fullTitle);
+    setMetaTag('property', 'og:site_name', 'Sabrina Hänggi – Pflege auf Lanzarote');
     setMetaTag('property', 'og:description', description);
     setMetaTag('property', 'og:image', imageUrl);
 
