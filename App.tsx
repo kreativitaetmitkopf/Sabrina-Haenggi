@@ -32,9 +32,9 @@ const LanguagePersister: React.FC = () => {
   return null;
 };
 
-const App: React.FC = () => {
+export const AppShell: React.FC = () => {
   return (
-    <Router>
+    <>
       <LanguagePersister />
       <div className="flex flex-col min-h-screen font-sans text-dark bg-background">
         <Navbar />
@@ -57,6 +57,14 @@ const App: React.FC = () => {
         </main>
         <Footer />
       </div>
+    </>
+  );
+};
+
+const App: React.FC = () => {
+  return (
+    <Router>
+      <AppShell />
       <Analytics />
     </Router>
   );

@@ -1,4 +1,5 @@
 import React, { useEffect } from 'react';
+import { useLocation } from 'react-router-dom';
 import { SITE_CONFIG } from '../constants';
 
 interface SEOProps {
@@ -6,115 +7,138 @@ interface SEOProps {
   description: string;
   schema?: Record<string, any>;
   type?: 'website' | 'article';
+  noindex?: boolean;
 }
 
-export const SEO: React.FC<SEOProps> = ({ 
-  title, 
-  description, 
-  schema, 
-  type = 'website' 
-}) => {
-  const siteUrl = 'https://www.sabrinahaenggi.com'; // In Production from ENV if needed
-  
-  // Extract active language and subpath directly from browser location
-  const pathname = window.location.pathname;
+export const SITE_URL = 'https://www.sabrinahaenggi.com';
+export const OG_IMAGE = `${SITE_URL}/og-image.jpg`;
+const LANGS = ['de', 'es', 'en'] as const;
+const OG_LOCALE: Record<string, string> = { de: 'de_DE', es: 'es_ES', en: 'en_GB' };
+
+export interface SeoHead {
+  lang: string;
+  title: string;
+  description: string;
+  canonical: string;
+  alternates: { hreflang: string; href: string }[];
+  type: string;
+  schema?: Record<string, any>;
+  noindex?: boolean;
+}
+
+export const buildSeoHead = (pathname: string, p: SEOProps): SeoHead => {
   const parts = pathname.split('/');
-  const currentLang = (parts[1] === 'de' || parts[1] === 'es' || parts[1] === 'en') ? parts[1] : 'en';
-  const subpath = '/' + parts.slice(2).join('/');
-  
-  // Construct canonical URL matching the exact active language route
-  const formattedSubpath = subpath === '/' ? '' : subpath;
-  const canonicalUrl = `${siteUrl}/${currentLang}${formattedSubpath}`;
-  const fullTitle = `${title} | ${SITE_CONFIG.name}`;
-  const imageUrl = `${siteUrl}/og-image.jpg`;
+  const lang = (LANGS as readonly string[]).includes(parts[1]) ? parts[1] : 'de';
+  const rest = parts.slice(2).join('/');
+  const sub = rest ? `/${rest}` : '';
+  return {
+    lang,
+    title: `${p.title} | ${SITE_CONFIG.name}`,
+    description: p.description,
+    canonical: `${SITE_URL}/${lang}${sub}`,
+    alternates: [
+      ...LANGS.map(l => ({ hreflang: l, href: `${SITE_URL}/${l}${sub}` })),
+      { hreflang: 'x-default', href: `${SITE_URL}/de${sub}` },
+    ],
+    type: p.type || 'website',
+    schema: p.schema,
+    noindex: p.noindex,
+  };
+};
+
+const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+
+/** HTML für den <head> – wird beim Vorab-Rendern (Build) in die statischen Seiten geschrieben. */
+export const renderSeoHead = (h: SeoHead): string => {
+  const tags = [
+    `<title>${esc(h.title)}</title>`,
+    `<meta name="description" content="${esc(h.description)}" />`,
+    `<meta name="robots" content="${h.noindex ? 'noindex, follow' : 'index, follow'}" />`,
+    `<link rel="canonical" href="${h.canonical}" />`,
+    ...h.alternates.map(a => `<link rel="alternate" hreflang="${a.hreflang}" href="${a.href}" />`),
+    `<meta property="og:type" content="${h.type}" />`,
+    `<meta property="og:site_name" content="Sabrina Hänggi – Pflege auf Lanzarote" />`,
+    `<meta property="og:locale" content="${OG_LOCALE[h.lang]}" />`,
+    `<meta property="og:url" content="${h.canonical}" />`,
+    `<meta property="og:title" content="${esc(h.title)}" />`,
+    `<meta property="og:description" content="${esc(h.description)}" />`,
+    `<meta property="og:image" content="${OG_IMAGE}" />`,
+    `<meta property="og:image:width" content="1200" />`,
+    `<meta property="og:image:height" content="630" />`,
+    `<meta name="twitter:card" content="summary_large_image" />`,
+    `<meta name="twitter:title" content="${esc(h.title)}" />`,
+    `<meta name="twitter:description" content="${esc(h.description)}" />`,
+    `<meta name="twitter:image" content="${OG_IMAGE}" />`,
+  ];
+  if (h.schema) tags.push(`<script type="application/ld+json" id="json-ld-data">${JSON.stringify(h.schema).replace(/</g, '\\u003c')}</script>`);
+  return tags.join('\n    ');
+};
+
+export const SEO: React.FC<SEOProps> = (props) => {
+  const { pathname } = useLocation();
+  const head = buildSeoHead(pathname, props);
+
+  // Beim Vorab-Rendern (kein window) Kopfdaten einsammeln
+  if (typeof window === 'undefined') {
+    (globalThis as any).__SEO_HEAD__ = head;
+  }
 
   useEffect(() => {
-    // 1. Set Document Title
-    document.title = fullTitle;
+    document.title = head.title;
+    document.documentElement.setAttribute('lang', head.lang);
 
-    // 2. Set HTML tag's lang attribute dynamically
-    const htmlElement = document.documentElement;
-    if (htmlElement) {
-      htmlElement.setAttribute('lang', currentLang);
-    }
-
-    // 3. Helper for Meta Tags
-    const setMetaTag = (attr: 'name' | 'property', value: string, content: string) => {
-      let element = document.querySelector(`meta[${attr}="${value}"]`);
-      if (!element) {
-        element = document.createElement('meta');
-        element.setAttribute(attr, value);
-        document.head.appendChild(element);
+    const setMeta = (attr: 'name' | 'property', key: string, content: string) => {
+      let el = document.querySelector(`meta[${attr}="${key}"]`);
+      if (!el) {
+        el = document.createElement('meta');
+        el.setAttribute(attr, key);
+        document.head.appendChild(el);
       }
-      element.setAttribute('content', content);
+      el.setAttribute('content', content);
     };
 
-    // Standard meta description
-    setMetaTag('name', 'description', description);
+    setMeta('name', 'description', head.description);
+    setMeta('name', 'robots', head.noindex ? 'noindex, follow' : 'index, follow');
+    setMeta('property', 'og:type', head.type);
+    setMeta('property', 'og:url', head.canonical);
+    setMeta('property', 'og:title', head.title);
+    setMeta('property', 'og:description', head.description);
+    setMeta('property', 'og:locale', OG_LOCALE[head.lang]);
+    setMeta('property', 'og:image', OG_IMAGE);
+    setMeta('name', 'twitter:title', head.title);
+    setMeta('name', 'twitter:description', head.description);
 
-    // Open Graph
-    setMetaTag('property', 'og:type', type);
-    setMetaTag('property', 'og:url', canonicalUrl);
-    setMetaTag('property', 'og:title', fullTitle);
-    setMetaTag('property', 'og:site_name', 'Sabrina Hänggi – Pflege auf Lanzarote');
-    setMetaTag('property', 'og:description', description);
-    setMetaTag('property', 'og:image', imageUrl);
-
-    // Twitter
-    setMetaTag('name', 'twitter:card', 'summary_large_image');
-    setMetaTag('name', 'twitter:url', canonicalUrl);
-    setMetaTag('name', 'twitter:title', fullTitle);
-    setMetaTag('name', 'twitter:description', description);
-    setMetaTag('name', 'twitter:image', imageUrl);
-
-    // Canonical Link
     let link = document.querySelector('link[rel="canonical"]');
     if (!link) {
       link = document.createElement('link');
       link.setAttribute('rel', 'canonical');
       document.head.appendChild(link);
     }
-    link.setAttribute('href', canonicalUrl);
+    link.setAttribute('href', head.canonical);
 
-    // Alternate Hreflang Tags (critical for multilingual SEO)
-    const languages: ('de' | 'es' | 'en')[] = ['de', 'es', 'en'];
-    
-    // Remove stale hreflang alternate tags to prevent build-up
     document.querySelectorAll('link[rel="alternate"][hreflang]').forEach(el => el.remove());
-
-    // Inject language alternate links
-    languages.forEach(lang => {
-      const altLink = document.createElement('link');
-      altLink.setAttribute('rel', 'alternate');
-      altLink.setAttribute('hreflang', lang);
-      altLink.setAttribute('href', `${siteUrl}/${lang}${formattedSubpath}`);
-      document.head.appendChild(altLink);
+    head.alternates.forEach(a => {
+      const el = document.createElement('link');
+      el.setAttribute('rel', 'alternate');
+      el.setAttribute('hreflang', a.hreflang);
+      el.setAttribute('href', a.href);
+      document.head.appendChild(el);
     });
 
-    // Inject x-default alternate link (English as fallback)
-    const defaultAltLink = document.createElement('link');
-    defaultAltLink.setAttribute('rel', 'alternate');
-    defaultAltLink.setAttribute('hreflang', 'x-default');
-    defaultAltLink.setAttribute('href', `${siteUrl}/en${formattedSubpath}`);
-    document.head.appendChild(defaultAltLink);
-
-    // Structured Data (JSON-LD)
     const SCRIPT_ID = 'json-ld-data';
     let script = document.getElementById(SCRIPT_ID);
-    
-    if (schema) {
+    if (head.schema) {
       if (!script) {
         script = document.createElement('script');
         script.id = SCRIPT_ID;
         script.setAttribute('type', 'application/ld+json');
         document.head.appendChild(script);
       }
-      script.textContent = JSON.stringify(schema);
-    } else {
-        if (script) script.remove();
+      script.textContent = JSON.stringify(head.schema);
+    } else if (script) {
+      script.remove();
     }
-
-  }, [fullTitle, description, canonicalUrl, type, schema, imageUrl, currentLang, formattedSubpath]);
+  }, [head.title, head.description, head.canonical, head.lang, head.type, head.noindex, JSON.stringify(head.schema)]);
 
   return null;
 };

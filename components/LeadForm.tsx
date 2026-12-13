@@ -30,7 +30,7 @@ export const LeadForm: React.FC<LeadFormProps> = ({ magnet, onSuccess }) => {
   const [serverError, setServerError] = useState<string | null>(null);
 
   // Determine active language
-  const firstSegment = window.location.pathname.split('/')[1];
+  const firstSegment = (typeof window !== 'undefined' ? window.location.pathname : '').split('/')[1];
   const currentLang: Language = (firstSegment === 'de' || firstSegment === 'es' || firstSegment === 'en') ? firstSegment : 'en';
   const t = TRANSLATIONS[currentLang];
 

@@ -13,8 +13,8 @@ export const TRANSLATIONS = {
   de: {
     meta: {
       home: {
-        title: "Mobile Pflege & 24/7 Betreuung Lanzarote",
-        description: "Ihr deutscher Pflegedienst auf Lanzarote. Mobile Pflege und medizinische Versorgung, 24h Pflege-WG in Planung. Jetzt beraten lassen.",
+        title: "Krankenpflege & mobile Pflege auf Lanzarote – deutschsprachig",
+        description: "Deutschsprachige Krankenpflege auf Lanzarote: Dipl. Pflegefachfrau HF Sabrina Hänggi kommt zu Ihnen nach Hause – mobile Pflege, Urlaubs- und Verhinderungspflege auf der ganzen Insel.",
       },
       downloads: {
         title: "Wissenswertes & Checklisten für Pflege auf Lanzarote",
@@ -62,7 +62,7 @@ export const TRANSLATIONS = {
       pressLabel: "Bekannt aus dem Wochenblatt",
     },
     home: {
-      badge: "Ihr Pflegedienst auf Lanzarote",
+      badge: "Deutschsprachige Krankenpflege auf Lanzarote",
       heroTitle: "Pflege unter Palmen. {br} {spanStart}Sicherheit{spanEnd} für Ihre Liebsten.",
       heroDesc: "Mobile Pflege bei Ihnen vor Ort – und bald auch 24/7 Betreuung in unserer Pflege-WG, die gerade entsteht. Deutschsprachig, professionell und herzlich.",
       ctaChecklist: "Kostenlose Checkliste",
@@ -75,7 +75,7 @@ export const TRANSLATIONS = {
       servicesSubtitle: "Pflege, die sich Ihrer Situation anpasst",
       servicesDesc: "Jeder Mensch hat eigene Bedürfnisse. Deswegen bieten wir flexible Modelle, die zu Ihrem Alltag, Ihrer Familie und Ihrer aktuellen Lage passen.",
       
-      mobileTitle: "Mobile Pflege in Ihrem Zuhause",
+      mobileTitle: "Mobile Krankenpflege in Ihrem Zuhause",
       mobileDesc: "Wir kommen direkt zu Ihnen ins Feriendomizil oder in Ihre Wohnung auf Lanzarote. Sie erhalten professionelle Pflege in vertrauter Umgebung – ruhig, respektvoll, zuverlässig.",
       typicalServices: "Typische Leistungen:",
       mobileServices: [
@@ -158,6 +158,14 @@ export const TRANSLATIONS = {
       title: "FAQ",
       subtitle: "Ihre häufigsten Fragen zur Pflege auf Lanzarote beantwortet.",
       items: [
+        {
+          question: "Gibt es deutschsprachige Krankenpflege auf Lanzarote?",
+          answer: "Ja. Sabrina Hänggi ist diplomierte Pflegefachfrau HF aus der Schweiz und hat über 20 Jahre Erfahrung in der Notfallmedizin. Sie kommt auf ganz Lanzarote zu Ihnen – in Ihre Wohnung, Ihr Ferienhaus oder Ihr Hotel – und spricht mit Ihnen und Ihren Angehörigen Deutsch."
+        },
+        {
+          question: "In welchen Orten auf Lanzarote sind Sie unterwegs?",
+          answer: "Auf der ganzen Insel, zum Beispiel in Costa Teguise, Arrecife, Puerto del Carmen, Playa Blanca, Teguise, Tías, Yaiza, San Bartolomé, Tinajo und Haría."
+        },
         {
           question: "Für wen ist die Pflege geeignet?",
           answer: "Für Menschen, die auf Lanzarote leben oder hier Urlaub machen und Unterstützung brauchen – sowie für Angehörige aus dem DACH-Raum, die Klarheit und Entlastung möchten."
@@ -337,8 +345,8 @@ export const TRANSLATIONS = {
   es: {
     meta: {
       home: {
-        title: "Asistencia Domiciliaria y Colectiva 24/7 Lanzarote",
-        description: "Su servicio de asistencia de habla alemana en Lanzarote. Cuidado móvil, atención médica y comunidad de convivencia de 24 horas. Pida asesoramiento.",
+        title: "Cuidados a domicilio en Lanzarote – en alemán y español",
+        description: "Cuidados a domicilio en toda Lanzarote con Sabrina Hänggi, Dipl. Pflegefachfrau HF (Suiza): asistencia móvil, cuidados en vacaciones y cuidados de respiro. Atención en alemán.",
       },
       downloads: {
         title: "Información Útil y Listas de Control para Cuidados en Lanzarote",
@@ -386,7 +394,7 @@ export const TRANSLATIONS = {
       pressLabel: "Visto en el Wochenblatt",
     },
     home: {
-      badge: "Su servicio de asistencia en Lanzarote",
+      badge: "Cuidados a domicilio en Lanzarote",
       heroTitle: "Cuidado bajo las palmeras. {br} {spanStart}Seguridad{spanEnd} para sus seres queridos.",
       heroDesc: "Asistencia móvil en su domicilio – y pronto también atención 24/7 en nuestra vivienda compartida, que está en preparación. Servicio profesional, cercano y en su idioma.",
       ctaChecklist: "Lista de control gratuita",
@@ -482,6 +490,14 @@ export const TRANSLATIONS = {
       title: "Preguntas Frecuentes",
       subtitle: "Resolvemos sus dudas más habituales sobre la asistencia en Lanzarote.",
       items: [
+        {
+          question: "¿Hay cuidados a domicilio en alemán en Lanzarote?",
+          answer: "Sí. Sabrina Hänggi es Dipl. Pflegefachfrau HF (titulación suiza) y tiene más de 20 años de experiencia en medicina de urgencias. Le visita en toda Lanzarote – en su vivienda, su casa de vacaciones o su hotel – y habla en alemán con usted y su familia."
+        },
+        {
+          question: "¿En qué localidades de Lanzarote trabaja?",
+          answer: "En toda la isla, por ejemplo en Costa Teguise, Arrecife, Puerto del Carmen, Playa Blanca, Teguise, Tías, Yaiza, San Bartolomé, Tinajo y Haría."
+        },
         {
           question: "¿Para quién está pensado este servicio?",
           answer: "Para personas que residen en Lanzarote o pasan sus vacaciones aquí y necesitan asistencia, así como para familiares en el extranjero que buscan tranquilidad y apoyo profesional."
@@ -661,8 +677,8 @@ export const TRANSLATIONS = {
   en: {
     meta: {
       home: {
-        title: "Mobile Care & 24/7 Assisted Living Lanzarote",
-        description: "Your German-speaking care service in Lanzarote. Mobile care, medical services, and 24h shared senior flat. Get a free consultation.",
+        title: "Home Nursing Care in Lanzarote – German-Speaking",
+        description: "German-speaking home care in Lanzarote: Swiss-qualified nurse Sabrina Hänggi (Dipl. Pflegefachfrau HF) visits you at home – mobile care, holiday and respite care across the whole island.",
       },
       downloads: {
         title: "Guides & Checklists for Care in Lanzarote",
@@ -710,7 +726,7 @@ export const TRANSLATIONS = {
       pressLabel: "As seen in Wochenblatt",
     },
     home: {
-      badge: "Your Care Service in Lanzarote",
+      badge: "German-Speaking Home Care in Lanzarote",
       heroTitle: "Care under palm trees. {br} {spanStart}Security{spanEnd} for your loved ones.",
       heroDesc: "Mobile care in your home – and soon 24/7 support in our shared care flat, which is currently being prepared. German-speaking, professional, and heartfelt.",
       ctaChecklist: "Free Checklist",
@@ -806,6 +822,14 @@ export const TRANSLATIONS = {
       title: "FAQ",
       subtitle: "Your most common questions about care in Lanzarote answered.",
       items: [
+        {
+          question: "Is there German-speaking home nursing care in Lanzarote?",
+          answer: "Yes. Sabrina Hänggi is a Swiss-qualified nurse (Dipl. Pflegefachfrau HF) with more than 20 years of experience in emergency medicine. She visits you anywhere on Lanzarote – at your home, holiday home or hotel – and speaks German with you and your family."
+        },
+        {
+          question: "Which places in Lanzarote do you cover?",
+          answer: "The whole island, for example Costa Teguise, Arrecife, Puerto del Carmen, Playa Blanca, Teguise, Tías, Yaiza, San Bartolomé, Tinajo and Haría."
+        },
         {
           question: "Who is this care service suitable for?",
           answer: "For people living in Lanzarote or holidaying here who need support – as well as for family members abroad who want clarity and relief."

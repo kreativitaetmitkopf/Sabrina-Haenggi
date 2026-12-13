@@ -36,34 +36,47 @@ export const Home: React.FC = () => {
 
   const localBusinessSchema = {
     "@context": "https://schema.org",
-    "@type": "MedicalBusiness",
-    "name": `Sabrina Hänggi - ${t.nav.brandSub}`,
-    "image": "https://sabrinahaenggi.com/og-image.jpg",
-    "telephone": SITE_CONFIG.phone,
-    "email": SITE_CONFIG.email,
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "Calle la Rosa 14",
-      "addressLocality": "Lanzarote",
-      "addressRegion": "Lanzarote",
-      "postalCode": "35508",
-      "addressCountry": "ES"
-    },
-    "geo": {
-      "@type": "GeoCoordinates",
-      "latitude": 28.995,
-      "longitude": -13.59
-    },
-    "priceRange": "$$",
-    "description": t.meta.home.description,
-    "openingHoursSpecification": {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": [
-        "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"
-      ],
-      "opens": "00:00",
-      "closes": "23:59"
-    }
+    "@graph": [
+      {
+        "@type": ["MedicalBusiness", "LocalBusiness"],
+        "@id": "https://www.sabrinahaenggi.com/#business",
+        "name": "Sabrina Hänggi – Pflege unter Palmen",
+        "alternateName": ["Pflege unter Palmen", "Sabrina Hänggi Pflege auf Lanzarote"],
+        "description": t.meta.home.description,
+        "url": `https://www.sabrinahaenggi.com/${currentLang}`,
+        "image": "https://www.sabrinahaenggi.com/og-image.jpg",
+        "logo": "https://www.sabrinahaenggi.com/favicon.jpg",
+        "telephone": SITE_CONFIG.phone,
+        "email": SITE_CONFIG.email,
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Calle la Rosa 14",
+          "addressLocality": "Tahíche",
+          "addressRegion": "Las Palmas",
+          "postalCode": "35508",
+          "addressCountry": "ES"
+        },
+        "geo": { "@type": "GeoCoordinates", "latitude": 28.995, "longitude": -13.59 },
+        "areaServed": { "@type": "Place", "name": "Lanzarote, Islas Canarias" },
+        "knowsLanguage": ["de", "es"],
+        "priceRange": "$$",
+        "sameAs": [SITE_CONFIG.facebookUrl, "https://www.facebook.com/profile.php?id=61595177554743"],
+        "founder": {
+          "@type": "Person",
+          "name": "Sabrina Hänggi",
+          "jobTitle": "Dipl. Pflegefachfrau HF",
+          "knowsLanguage": ["de", "es"]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": t.faq.items.map(f => ({
+          "@type": "Question",
+          "name": f.question,
+          "acceptedAnswer": { "@type": "Answer", "text": f.answer }
+        }))
+      }
+    ]
   };
 
   const formatHeroTitle = (text: string) => {
