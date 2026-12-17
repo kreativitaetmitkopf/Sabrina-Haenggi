@@ -52,6 +52,10 @@ const urls = IN_SITEMAP.flatMap(sub => LANGS.map(l => {
 }));
 fs.writeFileSync(path.join(dist, 'sitemap.xml'),
   `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${urls.join('\n')}\n</urlset>\n`);
-fs.writeFileSync(path.join(dist, 'robots.txt'), `User-agent: *\nAllow: /\nDisallow: /api/\n\nSitemap: ${SITE}/sitemap.xml\n`);
+const AI_BOTS = ['GPTBot', 'OAI-SearchBot', 'ChatGPT-User', 'ClaudeBot', 'Claude-SearchBot', 'Claude-User', 'PerplexityBot', 'Perplexity-User', 'Google-Extended', 'Applebot-Extended', 'Bingbot'];
+fs.writeFileSync(path.join(dist, 'robots.txt'),
+  `User-agent: *\nAllow: /\nDisallow: /api/\n\n` +
+  `# KI-Suchdienste ausdrücklich erlaubt\n` + AI_BOTS.map(b => `User-agent: ${b}\nAllow: /\nDisallow: /api/\n`).join('\n') +
+  `\nSitemap: ${SITE}/sitemap.xml\n`);
 
 console.log(`Prerender: ${count} Seiten, sitemap.xml und robots.txt erstellt.`);
