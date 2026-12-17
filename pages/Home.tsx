@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { Button } from '../components/Button';
-import { CheckCircle2, Heart, Clock, Phone, MapPin, AlertCircle, ChevronDown, Facebook, MessageCircle, ArrowRight } from 'lucide-react';
+import { CheckCircle2, Heart, Clock, Phone, MapPin, AlertCircle, ChevronDown, Facebook, MessageCircle, ArrowRight, LifeBuoy } from 'lucide-react';
 import { useNavigate, useLocation } from 'react-router-dom';
 import { SITE_CONFIG } from '../constants';
 import { SEO } from '../components/SEO';
@@ -256,6 +256,50 @@ export const Home: React.FC = () => {
               <Button variant="outline" size="lg" className="w-full border-primary text-primary hover:bg-primary hover:text-white" onClick={() => navigate(`/${currentLang}/warteliste`)}>
                 {t.home.ctaWg}
               </Button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* NOTFALLFIT – Erste-Hilfe-Kurse */}
+      <section id="notfallfit" className="py-20 bg-white border-t border-gray-100 scroll-mt-28">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            <div className="relative order-2 lg:order-1">
+              <div className="absolute -inset-4 bg-red-100/60 rounded-[3rem] -rotate-2"></div>
+              <img
+                src={newsKursImage}
+                alt={t.home.nfImageAlt}
+                className="relative rounded-[2.5rem] w-full h-80 lg:h-[460px] object-cover object-[center_32%] shadow-2xl"
+                loading="lazy"
+              />
+            </div>
+            <div className="order-1 lg:order-2">
+              <div className="inline-flex items-center gap-2 px-4 py-2 bg-red-50 text-red-600 border border-red-100 rounded-full text-sm font-bold mb-6">
+                <LifeBuoy size={16} /> {t.home.nfKicker}
+              </div>
+              <h2 className="text-3xl md:text-4xl font-extrabold text-dark mb-6 leading-tight">{t.home.nfTitle}</h2>
+              <p className="text-gray-600 text-lg leading-relaxed mb-6">{t.home.nfDesc}</p>
+              <ul className="space-y-3 mb-8">
+                {t.home.nfPoints.map((p: string) => (
+                  <li key={p} className="flex items-start text-gray-700">
+                    <CheckCircle2 className="w-5 h-5 text-red-500 mr-3 mt-1 flex-shrink-0" />
+                    <span className="font-medium">{p}</span>
+                  </li>
+                ))}
+              </ul>
+              <blockquote className="border-l-4 border-red-200 pl-5 mb-8 text-gray-700 italic">
+                {t.home.nfQuote}
+                <footer className="not-italic text-sm text-gray-500 mt-2">{t.home.nfQuoteBy}</footer>
+              </blockquote>
+              <a
+                href="https://notfallfit.es/?utm_source=pflegeunterpalmen&utm_medium=website&utm_campaign=notfallfit-bereich"
+                target="_blank"
+                rel="noopener"
+                className="inline-flex items-center px-8 py-4 rounded-2xl bg-red-600 text-white font-bold shadow-lg hover:bg-red-700 transition-colors"
+              >
+                {t.home.nfCta} <ArrowRight size={18} className="ml-2" />
+              </a>
             </div>
           </div>
         </div>

@@ -85,6 +85,14 @@ export const TRANSLATIONS = {
         "Pflegebescheinigung für Kostenträger"
       ],
       ctaInquire: "Unverbindlich anfragen",
+      nfKicker: "Zusätzlich: Erste-Hilfe-Kurse NOTFALLFIT",
+      nfTitle: "Damit Sie wissen, was zu tun ist – wenn es darauf ankommt",
+      nfDesc: "Viele Menschen auf Lanzarote leben allein oder zu zweit, weit weg von der Familie. Wenn dem Partner, der Nachbarin oder Ihnen selbst etwas passiert, zählen die ersten Minuten. In den NOTFALLFIT-Kursen übt Sabrina Hänggi mit Ihnen in kleinen Gruppen auf Deutsch, was im Notfall wirklich hilft – praktisch, verständlich und ohne Angst. Gerade wer allein lebt oder als Paar füreinander da sein möchte, gewinnt so Sicherheit.",
+      nfPoints: ["Wiederbelebung und Defibrillator praktisch üben", "Schlaganfall und Herzinfarkt erkennen", "Notruf 112 richtig absetzen – mit Adresse und Zufahrt auf Lanzarote", "Kleine Gruppen, auf Deutsch, mit Rollenspielen aus dem Alltag"],
+      nfQuote: "„… haben uns von Stufe 5 auf 8 gehoben und wir haben Sicherheit erlangt.“",
+      nfQuoteBy: "Roland & Olivia, Kursteilnehmende",
+      nfCta: "Kurse & Termine auf notfallfit.es",
+      nfImageAlt: "Sabrina Hänggi leitet einen NOTFALLFIT Erste-Hilfe-Kurs auf Lanzarote",
       
       wgTitle: "24/7 Private Pflege-WG",
       wgDesc: "Rund um die Uhr Betreuung in familiärer Atmosphäre in Tahíche. Ideal als dauerhafte Lösung oder als temporäre Entlastung für Angehörige.",
@@ -165,6 +173,10 @@ export const TRANSLATIONS = {
         {
           question: "In welchen Orten auf Lanzarote sind Sie unterwegs?",
           answer: "Auf der ganzen Insel, zum Beispiel in Costa Teguise, Arrecife, Puerto del Carmen, Playa Blanca, Teguise, Tías, Yaiza, San Bartolomé, Tinajo und Haría."
+        },
+        {
+          question: "Gibt es Erste-Hilfe-Kurse auf Deutsch auf Lanzarote?",
+          answer: "Ja. Unter dem Namen NOTFALLFIT bietet Sabrina Hänggi praktische Erste-Hilfe-Kurse auf Deutsch an – in kleinen Gruppen, mit Wiederbelebung am Übungsgerät und Rollenspielen. Termine finden Sie auf notfallfit.es."
         },
         {
           question: "Für wen ist die Pflege geeignet?",
@@ -417,6 +429,14 @@ export const TRANSLATIONS = {
         "Certificados de asistencia para aseguradoras"
       ],
       ctaInquire: "Solicitar información",
+      nfKicker: "Además: cursos de primeros auxilios NOTFALLFIT",
+      nfTitle: "Para que sepa qué hacer cuando de verdad importa",
+      nfDesc: "Muchas personas en Lanzarote viven solas o en pareja, lejos de su familia. Si a su pareja, a su vecina o a usted mismo le pasa algo, los primeros minutos cuentan. En los cursos NOTFALLFIT, Sabrina Hänggi practica con usted en grupos pequeños y en alemán lo que realmente ayuda en una emergencia: práctico, comprensible y sin miedo.",
+      nfPoints: ["Practicar la reanimación y el uso del desfibrilador", "Reconocer un ictus o un infarto", "Llamar al 112 correctamente, con dirección y acceso en Lanzarote", "Grupos pequeños, en alemán, con casos de la vida diaria"],
+      nfQuote: "«… nos subió del nivel 5 al 8 y ganamos seguridad.» (traducido del alemán)",
+      nfQuoteBy: "Roland y Olivia, participantes",
+      nfCta: "Cursos y fechas en notfallfit.es",
+      nfImageAlt: "Sabrina Hänggi imparte un curso de primeros auxilios NOTFALLFIT en Lanzarote",
       
       wgTitle: "Vivienda Tutelada Privada 24/7",
       wgDesc: "Asistencia las 24 horas en un ambiente familiar en Tahíche. Ideal como solución permanente o como relevo temporal para familiares cuidadores.",
@@ -497,6 +517,10 @@ export const TRANSLATIONS = {
         {
           question: "¿En qué localidades de Lanzarote trabaja?",
           answer: "En toda la isla, por ejemplo en Costa Teguise, Arrecife, Puerto del Carmen, Playa Blanca, Teguise, Tías, Yaiza, San Bartolomé, Tinajo y Haría."
+        },
+        {
+          question: "¿Hay cursos de primeros auxilios en alemán en Lanzarote?",
+          answer: "Sí. Con el nombre NOTFALLFIT, Sabrina Hänggi ofrece cursos prácticos de primeros auxilios en alemán, en grupos pequeños, con reanimación en maniquí y casos prácticos. Encontrará las fechas en notfallfit.es."
         },
         {
           question: "¿Para quién está pensado este servicio?",
@@ -749,6 +773,14 @@ export const TRANSLATIONS = {
         "Care certificate for insurance providers"
       ],
       ctaInquire: "Inquire without Obligation",
+      nfKicker: "Also: NOTFALLFIT first-aid courses",
+      nfTitle: "So you know what to do when it really matters",
+      nfDesc: "Many people on Lanzarote live alone or as a couple, far from their family. If something happens to your partner, your neighbour or yourself, the first minutes count. In the NOTFALLFIT courses, Sabrina Hänggi practises with you in small groups, in German, what really helps in an emergency – practical, clear and without fear.",
+      nfPoints: ["Practise CPR and using a defibrillator", "Recognise a stroke or heart attack", "Call 112 correctly – with address and access details on Lanzarote", "Small groups, in German, with everyday role-plays"],
+      nfQuote: "“… took us from level 5 to 8, and we gained confidence.” (translated from German)",
+      nfQuoteBy: "Roland & Olivia, course participants",
+      nfCta: "Courses & dates on notfallfit.es",
+      nfImageAlt: "Sabrina Hänggi leading a NOTFALLFIT first-aid course on Lanzarote",
       
       wgTitle: "24/7 Private Shared Care Flat",
       wgDesc: "Around-the-clock support in a family atmosphere in Tahíche. Ideal as a permanent solution or as temporary relief for caring relatives.",
@@ -829,6 +861,10 @@ export const TRANSLATIONS = {
         {
           question: "Which places in Lanzarote do you cover?",
           answer: "The whole island, for example Costa Teguise, Arrecife, Puerto del Carmen, Playa Blanca, Teguise, Tías, Yaiza, San Bartolomé, Tinajo and Haría."
+        },
+        {
+          question: "Are there first-aid courses in German on Lanzarote?",
+          answer: "Yes. Under the name NOTFALLFIT, Sabrina Hänggi offers practical first-aid courses in German – in small groups, with CPR practice on a manikin and role-plays. You can find dates at notfallfit.es."
         },
         {
           question: "Who is this care service suitable for?",
