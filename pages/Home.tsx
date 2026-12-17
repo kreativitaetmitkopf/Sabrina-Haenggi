@@ -1,6 +1,5 @@
 import React, { useEffect, useState } from 'react';
 import { Button } from '../components/Button';
-import { Newspaper } from 'lucide-react';
 import { CheckCircle2, Heart, Clock, Phone, MapPin, AlertCircle, ChevronDown, Facebook, MessageCircle, ArrowRight } from 'lucide-react';
 import { useNavigate, useLocation } from 'react-router-dom';
 import { SITE_CONFIG } from '../constants';
@@ -11,6 +10,7 @@ import angehoerigenImage from '../assets/angehoerige.webp';
 import newsKursImage from '../assets/news-kurs.webp';
 import newsGuetzliImage from '../assets/news-guetzli.webp';
 import newsBaselImage from '../assets/news-basel.webp';
+import wochenblattImage from '../assets/wochenblatt-brigitte-sabrina.webp';
 import { Language, TRANSLATIONS } from '../lib/translations';
 
 export const Home: React.FC = () => {
@@ -440,17 +440,19 @@ export const Home: React.FC = () => {
              </div>
           </div>
 
-          {/* Wochenblatt – erscheint automatisch ab Erscheinungstag Ausgabe 481 (17.12.2026, Kanaren-Zeit) */}
-          {new Date() >= new Date('2026-12-17T00:00:00Z') && (
+          {/* Wochenblatt – Advertorial Ausgabe 481 (ab 17.12.2026) */}
           <a
             href={SITE_CONFIG.wochenblattArtikelUrl}
             target="_blank"
             rel="noopener"
             className="group mb-16 flex flex-col sm:flex-row items-center gap-6 rounded-3xl border border-accent/40 bg-accent/10 p-8 hover:shadow-xl transition-shadow"
           >
-            <div className="w-16 h-16 shrink-0 rounded-2xl bg-white flex items-center justify-center shadow">
-              <Newspaper className="text-dark" size={30} />
-            </div>
+            <img
+              src={wochenblattImage}
+              alt="Brigitte und Sabrina Hänggi im Gespräch"
+              className="w-full sm:w-64 h-52 sm:h-44 shrink-0 rounded-2xl object-cover object-center shadow"
+              loading="lazy"
+            />
             <div className="flex-grow text-center sm:text-left">
               <div className="text-xs font-bold uppercase tracking-widest text-gray-500 mb-1">{t.home.pressKicker}</div>
               <h4 className="text-xl font-bold text-dark mb-1">{t.home.pressTitle}</h4>
@@ -460,7 +462,6 @@ export const Home: React.FC = () => {
               {t.home.pressCta} <ArrowRight size={18} className="ml-2 group-hover:translate-x-1 transition-transform" />
             </div>
           </a>
-          )}
 
           <div className="flex flex-col sm:flex-row justify-center items-center gap-6">
             <Button size="lg" className="bg-[#1877F2] hover:bg-[#166fe5] px-10 border-none" onClick={() => window.open(SITE_CONFIG.facebookUrl, '_blank')}>
