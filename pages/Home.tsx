@@ -39,13 +39,13 @@ export const Home: React.FC = () => {
     "@graph": [
       {
         "@type": ["MedicalBusiness", "LocalBusiness"],
-        "@id": "https://www.sabrinahaenggi.com/#business",
-        "name": "Sabrina Hänggi – Pflege unter Palmen",
-        "alternateName": ["Pflege unter Palmen", "Sabrina Hänggi Pflege auf Lanzarote"],
+        "@id": "https://www.pflegeunterpalmen.com/#business",
+        "name": "Pflege unter Palmen",
+        "alternateName": ["Pflege unter Palmen Lanzarote", "Sabrina Hänggi – Pflege auf Lanzarote"],
         "description": t.meta.home.description,
-        "url": `https://www.sabrinahaenggi.com/${currentLang}`,
-        "image": "https://www.sabrinahaenggi.com/og-image.jpg",
-        "logo": "https://www.sabrinahaenggi.com/favicon.jpg",
+        "url": `https://www.pflegeunterpalmen.com/${currentLang}`,
+        "image": "https://www.pflegeunterpalmen.com/og-image.jpg",
+        "logo": "https://www.pflegeunterpalmen.com/favicon.jpg",
         "telephone": SITE_CONFIG.phone,
         "email": SITE_CONFIG.email,
         "address": {

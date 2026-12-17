@@ -1,6 +1,5 @@
 import React, { useEffect } from 'react';
 import { useLocation } from 'react-router-dom';
-import { SITE_CONFIG } from '../constants';
 
 interface SEOProps {
   title: string;
@@ -10,7 +9,7 @@ interface SEOProps {
   noindex?: boolean;
 }
 
-export const SITE_URL = 'https://www.sabrinahaenggi.com';
+export const SITE_URL = 'https://www.pflegeunterpalmen.com';
 export const OG_IMAGE = `${SITE_URL}/og-image.jpg`;
 const LANGS = ['de', 'es', 'en'] as const;
 const OG_LOCALE: Record<string, string> = { de: 'de_DE', es: 'es_ES', en: 'en_GB' };
@@ -33,7 +32,7 @@ export const buildSeoHead = (pathname: string, p: SEOProps): SeoHead => {
   const sub = rest ? `/${rest}` : '';
   return {
     lang,
-    title: `${p.title} | ${SITE_CONFIG.name}`,
+    title: `${p.title} | Pflege unter Palmen`,
     description: p.description,
     canonical: `${SITE_URL}/${lang}${sub}`,
     alternates: [
@@ -57,7 +56,7 @@ export const renderSeoHead = (h: SeoHead): string => {
     `<link rel="canonical" href="${h.canonical}" />`,
     ...h.alternates.map(a => `<link rel="alternate" hreflang="${a.hreflang}" href="${a.href}" />`),
     `<meta property="og:type" content="${h.type}" />`,
-    `<meta property="og:site_name" content="Sabrina Hänggi – Pflege auf Lanzarote" />`,
+    `<meta property="og:site_name" content="Pflege unter Palmen – Lanzarote" />`,
     `<meta property="og:locale" content="${OG_LOCALE[h.lang]}" />`,
     `<meta property="og:url" content="${h.canonical}" />`,
     `<meta property="og:title" content="${esc(h.title)}" />`,

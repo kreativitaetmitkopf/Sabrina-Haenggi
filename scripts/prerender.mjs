@@ -9,7 +9,7 @@ const ssrDir = path.resolve('dist-ssr');
 const entry = fs.readdirSync(ssrDir).find(f => /^entry-server\.(m?js)$/.test(f));
 const { render } = await import(pathToFileURL(path.join(ssrDir, entry)).href);
 
-const SITE = 'https://www.sabrinahaenggi.com';
+const SITE = 'https://www.pflegeunterpalmen.com';
 const LANGS = ['de', 'es', 'en'];
 const SLUGS = ['pflege-checkliste', 'notfallmappe', 'ebook-entlastung'];
 const SUBS = ['', '/downloads', ...SLUGS.map(s => `/download/${s}`), '/warteliste', '/impressum', '/datenschutz'];
